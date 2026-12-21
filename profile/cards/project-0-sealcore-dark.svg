@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="152" viewBox="0 0 630 152" role="img" aria-label="SealCore — An essential, all-in-one plugin for a Minecraft SMP">
+  <title>SealCore — An essential, all-in-one plugin for a Minecraft SMP</title>
+  <style>
+    
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 400;
+        font-display: block;
+        src: url(data:font/woff2;base64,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) format('woff2');
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 700;
+        font-display: block;
+        src: url(data:font/woff2;base64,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) format('woff2');
+      }
+    
+    svg, text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .pr-bar {
+      transform-box: fill-box;
+      transform-origin: left;
+      animation: barGrow 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes barGrow {
+      0%, 3% { transform: scaleX(0); opacity: 0; }
+      14%, 84% { transform: scaleX(1); opacity: 1; }
+      92%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+    .pr-tag {
+      animation: tagIn 12s ease-out infinite;
+    }
+    @keyframes tagIn {
+      0%, 6% { opacity: 0; transform: translateY(4px); }
+      15%, 84% { opacity: 1; transform: translateY(0); }
+      92%, 100% { opacity: 0; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="151" rx="12" fill="#121212" stroke="#2A2A2A" stroke-width="1"/>
+  
+    <rect class="pr-bar" x="24" y="20" width="42" height="4.5" rx="2.2" fill="#FFFFFF"/>
+    <text x="24" y="56" font-size="28" font-weight="700" fill="#F5F5F5">SealCore</text>
+    <circle cx="546.8" cy="48" r="5.5" fill="#B07219"/>
+    <text x="606" y="53" text-anchor="end" font-size="17.5" font-weight="700" fill="#8E8E8E">Java</text>
+    <text x="24" y="84" font-size="18" fill="#8E8E8E">An essential, all-in-one plugin for a Minecraft SMP</text>
+    
+        <g class="pr-tag" style="animation-delay:0.20s">
+          <rect x="24" y="108" width="115.8" height="28" rx="6" fill="#222222" stroke="#2A2A2A" stroke-width="1"/>
+          <text x="81.9" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#8E8E8E">minecraft</text>
+        </g>
+      
+
+        <g class="pr-tag" style="animation-delay:0.30s">
+          <rect x="147.8" y="108" width="66" height="28" rx="6" fill="#222222" stroke="#2A2A2A" stroke-width="1"/>
+          <text x="180.8" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#8E8E8E">smp</text>
+        </g>
+      
+
+        <g class="pr-tag" style="animation-delay:0.40s">
+          <rect x="221.8" y="108" width="85.19999999999999" height="28" rx="6" fill="#222222" stroke="#2A2A2A" stroke-width="1"/>
+          <text x="264.4" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#8E8E8E">plugin</text>
+        </g>
+      
+  
+</svg>

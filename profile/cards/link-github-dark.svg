@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="74" viewBox="0 0 414 74" role="img" aria-label="GitHub (@swe3tie)">
+  <title>GitHub (@swe3tie)</title>
+  <style>
+    
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 400;
+        font-display: block;
+        src: url(data:font/woff2;base64,d09GMgABAAAAAAWAABAAAAAACpQAAAUlAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AdBEICohkhyILIgABNgIkA0AEIAWEPgcgDAcblAjIngNu83TET0TEI0moRORoozO6+eQoHv7zr+/3qXufqkZUNAuKQH+pOxso/c5+kNCxHCsi+wc7/VfIScmA51gXXlAQez+MEVr/CE7g/McCwm5vVYlpu42QUIaT9D9AO+y/P1TNyxoU0DmBQjEOzW2b9o+NtYBCEN6dg3oV6IVqC6wlKYF20N2EYH51VALdAEklJKHWJnQoQiAbplTUilVaKySqobUfBLJ5CNE9N7NOM5PDkI7YvFHDguSvpXPGrjh9LjQIiQgfagCdzva9IVCdtsd2rCpdke3A+pNjr87AQKKLoxnOXLccwBtGmal29t5i/HlRzaMg6sn/GWlC+gyjxAmhU0I/MRgn+q5jvZNRwInbmcGoDGGCfPEqIUUvgECFFHXcQnoFUrkx9oJ4C1rc1crOiJmx9r8mU4zaKF0wSkERfabMtKSFoMBO/E73TOaCc0474nDBUQjR2q8nai+hUaDMF/tAvAODvP1GopCk0Y7wGeJNkMS4bgU9inPy9L7ZFayO9NQDV95/GlXzflau7k/k5slXUmrscvVG5Cga+XFpK6lUpc5VTkY6JmfI1YzNpb45xa7fsXWoaSKGcUFihHSzVskaWd7mrgGB7iVsvhzdU5H14YhyYhSFotkW2CfqCJT7js4nLecrrqHzbe/eaWTufuXEHL2Zr8ipUXk0qnJeQ6KzPrC3uB6+MPjUpaHuZIcn049cHHD4/CDn0ZxlrPHAjTm2dYvqbnPcY8bH71GfcuSpjTf5ynV0BA1Din2K9ZVQsevq63ZHO2WlRpy68iyafdCZoeEzk4j9HRwfriY43uROBOHv7PLiNIIRYjGBIxqEIME6jETow+bvb2NzfV0V4P2SFvwT7LQ2G/8ZQdNFbVCiudl95bPOR93fLxcxq0hLaMh/wadkRnVCnMSOYrxCPiZDjiKV0NSF7+/i+NAW3zxv4sALaS/G2LniHErK+R/emUjdbqwjavCx70+Ky/CyONiy8fX6zY31WzUr7hBsrMzQ7PTgzY1cUXXVn/drU4zd9Wvkaq/RV2vwq87SO/YaJnT9rB2zclVVnN2N65XagD0Ivav1Ghl5yvzoqZ2Pft34lUQlR80au/wXRhkf7UNQii/AKETfiZkYhYVtNUbeVk0wM3O9RrJlXwaw6/9jwZZ2V01ItCA+VlExo5EuAKuLOMjhelFaSlFShFSIOAhJIhr68b1J5g36rScph+8YC3BQnjfEAepp2wNyat25mcbWZldatUMi0ZD2rmJhaVXt2Xac0mtntZQebz9b97awS9YmHK9T1vHo0ESvNdw/7pVrYhsmM5yRtoGG+sW22bZFaLrENpWVm9lsc3mZCaIniEe7nj3pqW2wBaSpVZL1kkBaUO/e1bcvQ/JbYkz1Hfjqw6dOgl1fvv/zX8JWkzirb2s0JhD8Zro2XQ/5/4olojioV3KifXCCFzzqbEC7+TFUgRzgJ7UAXwv0coBOz9C+9vMqCcUVKlF34RX+zNlhmK/spId32ZVlDrJr03Sz2wyhZbWbolIs6GbARL2GP3q2EfIx95KMjUYMYQxTmcQY1CfEIaJPj16T1CImEcYx+gyboDNi2IgWZhE9pgxijLOLGDehr++7WDq16tShY76XxdWwOmeslpgaQbx7d2nwHdtJI0bNGb+j4azOdj/IYq1BZIgz7zIaN6JfRGjuLtyUSb1GjI9y1q952aRRE0TatOnR15s/JahV6N3nte2waNt9Yw1iONq1IjqBkPtCaW2tvg4AAA==) format('woff2');
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 700;
+        font-display: block;
+        src: url(data:font/woff2;base64,d09GMgABAAAAAAWEABAAAAAACmgAAAUrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAdBEICohkhxsLIgABNgIkA0AEIAWEJgcgDAcbYwijopTx/ZD91YENxrQCvwgGEGPwCBYxRGqsCMY1+eJWHy9WHP7QNAeKR96t5jW82GXw3/9adl/9nknyK4DoQEUvKyRFJFS37bGLLBSg0Axyz0ri4e18332I+WJw9xHwEIgXsrpU2CBMGsG1U7aM3f7UueXh7fb+1ZoncBg2bwEGRwWSx2lbwBGFWKCX/7AA+V9YZnardkoLqrltrivwP/9zLPX+VYB3Pj8846NMzaao2IAmPqCIFNo7GxVIgeKWuRldY4D9cVxerhUClQDABGIkUSBlnAhEnaZA8zyVCbRJAP8BEIimSTSsnE/b/cU06AFalippdIiWQcRO2vcGk6ANSIEEgHJHcW9QLkmr7U6pjF1WACzeXyusEAEMFSJ1OXTRBABn9ao0f/49xnuxNnuBnnfPYNnq0KuZSDkDjRJisO3YGi1CwHeZDqgGadT0HjxRCwAHsLNQZ3fACsB+ZhyBjR7qAOXYXPr6NLZ36wUTkQkgxZRUKsxgpFDQRn/y88Jdt5xzxkmHHEwiOVGlBrHW9/QC1EAbQC/QCtAIbGGsopBCrwKM9AYrW6rbY5xqGJilMXsqt+T5VCH7z7zEJ8Tsxnxj6fHSk6KcFI+94ObBkxii+VmNReIwz3IfzUhsrNtXbjUSIjBQxMpPJaxqVoc/xroN0VUud/KqMgdI7fZj6kVTWcxaCLUa+FVXxOMjxryT6oyZJEWsylMYnV+OEy2tZkjBz6uvtME7NvqaY2w78TvWVTusj2uPZ/tRtK4+msOhhgN3Rq2qVBXLdY8Vj9+j3eJA7Eh3zK+j1d7uod1XKsunMQeW0p11pSZlEXOD1HfmoWx6yUkJGb2diCL7PokA3fdGEUIaRthetIqQMFyChXAFhiOw4ljy/zUJ2xdGgLpOLf1aouqU+JcYONoxrQr9NBU7UqfuNJ6a/vRX6gJjMOe/7sseUU0wrMglxMqg2+BLsA1sChHZ2feJL4klbeUn8HDnHx80rnCO7K3zEke7iSOmQWyG7drdpdjDfyCq/Df0ZW7245s8GClC9wpCzFLjf5c3t2uz0yeeoe3uLqtcoY6YyGVXSt+IUUtvF5Y30jNTE2ai3d/tUil1SVscRLU2q7rveu763erdWq7Wh8A3cmBDYpUiaaHMO/sMumzHTFnIw0UQNS5Ft3S8FnxkuR3nwTo/S8drJ5ZH24gNhi5kXjpJN3DbsaWlNkzJNIBFkUZhtltUZZ5DkAqDzSwjhtyja+OJW7nfn1aTVM7PFrHdMRhg7x0ncelJh9GBnqRwmy7P4ydl77yWmYPVJ0whZlTn1ZhRyHy8VpvpRTu2FlB0mWl2Rb1Gd4C0E94oTTODP+l71tv7+9vHD2y1sHEOX+vruzYcfBjLtICimt45sBmwBLAhDPgvgYCNCbX13MGmmrmvbY3hA/Dq4eXj0l4v73/6N/d/1pzho9irBBCEltfKCv5f/xZAolxtsuGwQYZRA6GqAhQ2QAlDwAXwm+YAXhKg1mXlriiyvltgwOUCtRXAHe9blnT6xTLl7rCCWedYiWE+VkE7glk0aF5EUKmZVaTcHVYNleJ61tIBlspI8UuTK/JLigmyIsVERBUpkIok8vxi0grUMtIytkhkJIVYkPIKYrNfRcOyjYWJifTQTCxtELr9XAoS3B1N6uTs+1EZWYfl76I/mYOR+mhMIyCnOOFOOnkZcaQgdiexkqKojDzIscrSV5RV2zno6CJiq19XErAtKCOF7m+WfsfEmkaRZv/DApDSG1E/uQE=) format('woff2');
+      }
+    
+    svg, text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .lk-inner {
+      animation: lkIn 12s ease-out infinite;
+    }
+    @keyframes lkIn {
+      0%, 4% { opacity: 0; transform: translateY(5px); }
+      14%, 84% { opacity: 1; transform: translateY(0); }
+      92%, 100% { opacity: 0; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="413" height="73" rx="12" fill="#121212" stroke="#2A2A2A" stroke-width="1"/>
+  
+    <g class="lk-inner" style="animation-delay:0.00s">
+      <rect x="14" y="14" width="46" height="46" rx="10" fill="#222222" stroke="#2A2A2A" stroke-width="1"/>
+      <g transform="translate(24 24) scale(1.0833)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F5F5F5"/></g>
+      <text x="76" y="34" font-size="22" font-weight="700" fill="#F5F5F5">GitHub</text>
+      <text x="76" y="57" font-size="17.5" fill="#8E8E8E">@swe3tie</text>
+    </g>
+  
+</svg>
